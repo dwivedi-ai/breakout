@@ -1,0 +1,1 @@
+/usr/bin/gcc -g CMakeFiles/breakout.dir/src/main.c.o CMakeFiles/breakout.dir/src/game.c.o CMakeFiles/breakout.dir/src/menu.c.o CMakeFiles/breakout.dir/src/audio.c.o -o breakout  -Wl,-rpath,/usr/local/lib /usr/local/lib/libraylib.so.5.5.0 

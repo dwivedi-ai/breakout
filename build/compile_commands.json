@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/home/ankit/Documents/gdev/breakout/build",
+  "command": "/usr/bin/gcc -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -DUSE_LIBTYPE_SHARED  -g -o CMakeFiles/breakout.dir/src/main.c.o -c /home/ankit/Documents/gdev/breakout/src/main.c",
+  "file": "/home/ankit/Documents/gdev/breakout/src/main.c",
+  "output": "CMakeFiles/breakout.dir/src/main.c.o"
+},
+{
+  "directory": "/home/ankit/Documents/gdev/breakout/build",
+  "command": "/usr/bin/gcc -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -DUSE_LIBTYPE_SHARED  -g -o CMakeFiles/breakout.dir/src/game.c.o -c /home/ankit/Documents/gdev/breakout/src/game.c",
+  "file": "/home/ankit/Documents/gdev/breakout/src/game.c",
+  "output": "CMakeFiles/breakout.dir/src/game.c.o"
+},
+{
+  "directory": "/home/ankit/Documents/gdev/breakout/build",
+  "command": "/usr/bin/gcc -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -DUSE_LIBTYPE_SHARED  -g -o CMakeFiles/breakout.dir/src/menu.c.o -c /home/ankit/Documents/gdev/breakout/src/menu.c",
+  "file": "/home/ankit/Documents/gdev/breakout/src/menu.c",
+  "output": "CMakeFiles/breakout.dir/src/menu.c.o"
+},
+{
+  "directory": "/home/ankit/Documents/gdev/breakout/build",
+  "command": "/usr/bin/gcc -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -DUSE_LIBTYPE_SHARED  -g -o CMakeFiles/breakout.dir/src/audio.c.o -c /home/ankit/Documents/gdev/breakout/src/audio.c",
+  "file": "/home/ankit/Documents/gdev/breakout/src/audio.c",
+  "output": "CMakeFiles/breakout.dir/src/audio.c.o"
+}
+]

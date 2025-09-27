@@ -1,0 +1,3 @@
+/home/ankit/Documents/gdev/breakout/build/CMakeFiles/breakout.dir
+/home/ankit/Documents/gdev/breakout/build/CMakeFiles/edit_cache.dir
+/home/ankit/Documents/gdev/breakout/build/CMakeFiles/rebuild_cache.dir
